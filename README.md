@@ -1,6 +1,6 @@
 ## Hi, I'm Ilyass 👋
 
-**Data Analyst · Analytics Engineer · M.S. Computer Science, CUNY Brooklyn College (GPA 3.97)**
+**Data Analyst · Analytics Engineer · M.S. Computer Science(GPA 3.97)**
 
 I build data pipelines, analytical models, and ML systems — with a focus on turning raw data into decisions. Targeting data analyst and analytics engineer roles.
 
